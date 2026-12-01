@@ -1,0 +1,68 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'maven-publish'
+    id 'net.minecraftforge.gradle' version '6.0.36'
+}
+
+version = project.mod_version
+group = 'com.github.copilot.wstunnel'
+base { archivesName = 'wstunnel-forge' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: project.mapping_channel, version: project.mapping_version
+    copyIdeResources = true
+
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            args '--tweakClass', 'org.spongepowered.asm.launch.MixinTweaker'
+            mods { wstunnel { source sourceSets.main } }
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.minecraftforge.net' }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+processResources {
+    inputs.property 'mod_version', mod_version
+    filesMatching(['META-INF/mods.toml', 'wstunnel.mixins.json']) {
+        expand 'mod_version': mod_version,
+               'mod_id': mod_id,
+               'mod_name': mod_name,
+               'mod_authors': mod_authors,
+               'mod_description': mod_description,
+               'minecraft_version_range': minecraft_version_range,
+               'forge_version_range': forge_version_range,
+               'loader_version_range': loader_version_range
+    }
+}
+
+jar {
+    manifest {
+        attributes(
+            'MixinConfigs': 'wstunnel.mixins.json',
+            'Specification-Title': project.mod_name,
+            'Specification-Vendor': project.mod_authors,
+            'Specification-Version': '1',
+            'Implementation-Title': project.mod_name,
+            'Implementation-Version': project.mod_version,
+            'Implementation-Vendor': project.mod_authors
+        )
+    }
+}

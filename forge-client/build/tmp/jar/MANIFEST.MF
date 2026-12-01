@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+MixinConfigs: wstunnel.mixins.json
+Specification-Title: MineLink WSTunnel
+Specification-Vendor: Copilot
+Specification-Version: 1
+Implementation-Title: MineLink WSTunnel
+Implementation-Version: 0.1.0
+Implementation-Vendor: Copilot
+

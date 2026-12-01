@@ -1,0 +1,12 @@
+listen = "0.0.0.0:8080"
+public_url = "wss://tunnel.example.com/tunnel"
+connection_timeout_seconds = 15
+idle_timeout_seconds = 300
+max_connections_per_user = 8
+max_global_connections = 1000
+max_frame_bytes = 65536
+max_buffered_bytes = 4194304
+# Authentication tokens are secrets. Supply tokens through the environment in production.
+auth_tokens = ["replace-with-a-long-random-token"]
+# Empty means allow all public destinations. Entries may be exact hosts or *.example.com.
+destination_allowlist = ["mc.example.net", "*.example.org"]

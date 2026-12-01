@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "wstunnel",
+  "version": "0.1.0",
+  "name": "Minecraft WebSocket Tunnel",
+  "description": "Routes multiplayer TCP connections through an authenticated WSS gateway.",
+  "authors": ["GitHub Copilot"],
+  "environment": "client",
+  "entrypoints": {"client": ["com.github.copilot.wstunnel.WSTunnelClient"]},
+  "mixins": ["wstunnel.mixins.json"],
+  "depends": {"fabricloader": ">=0.20.1", "minecraft": "1.21.11", "java": ">=21"}
+}

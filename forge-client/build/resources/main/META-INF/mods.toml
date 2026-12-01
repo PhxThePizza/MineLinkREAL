@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="wstunnel"
+version="0.1.0"
+displayName="MineLink WSTunnel"
+authors="Copilot"
+description="Routes Minecraft Java TCP connections through a WebSocket tunnel."
+
+[[dependencies.wstunnel]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.wstunnel]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="CLIENT"
+
+[[mixins]]
+config="wstunnel.mixins.json"

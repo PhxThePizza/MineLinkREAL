@@ -1,0 +1,14 @@
+/home/phoenix/Scripts/MINECRAFTWSSLINK/minecraft-ws-tunnel/gateway/target/release/deps/serde-bb710f9718745537.d: /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /home/phoenix/Scripts/MINECRAFTWSSLINK/minecraft-ws-tunnel/gateway/target/release/build/serde-53793a188eafa037/out/private.rs
+
+/home/phoenix/Scripts/MINECRAFTWSSLINK/minecraft-ws-tunnel/gateway/target/release/deps/libserde-bb710f9718745537.rlib: /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /home/phoenix/Scripts/MINECRAFTWSSLINK/minecraft-ws-tunnel/gateway/target/release/build/serde-53793a188eafa037/out/private.rs
+
+/home/phoenix/Scripts/MINECRAFTWSSLINK/minecraft-ws-tunnel/gateway/target/release/deps/libserde-bb710f9718745537.rmeta: /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /home/phoenix/Scripts/MINECRAFTWSSLINK/minecraft-ws-tunnel/gateway/target/release/build/serde-53793a188eafa037/out/private.rs
+
+/home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs:
+/home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs:
+/home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs:
+/home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs:
+/home/phoenix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs:
+/home/phoenix/Scripts/MINECRAFTWSSLINK/minecraft-ws-tunnel/gateway/target/release/build/serde-53793a188eafa037/out/private.rs:
+
+# env-dep:OUT_DIR=/home/phoenix/Scripts/MINECRAFTWSSLINK/minecraft-ws-tunnel/gateway/target/release/build/serde-53793a188eafa037/out
